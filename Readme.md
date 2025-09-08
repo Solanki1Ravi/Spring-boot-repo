@@ -13,6 +13,8 @@
 9. git stash clear
 10. git remote add origin <github url>
 11. git remote -v
- 
+12. git branch <branchName>
+13. git checkout <branchName>
+14. 
 
   
