@@ -15,6 +15,6 @@
 11. git remote -v
 12. git branch <branchName>
 13. git checkout <branchName>
-14. 
+14. git merge <branchName>
 
   
